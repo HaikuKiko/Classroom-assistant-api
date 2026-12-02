@@ -70,6 +70,10 @@ English language school.
 Public API docs: https://language-gym-api.onrender.com/docs (on the free plan, the first
 load after a quiet spell can take about a minute).
 
+## Security
+
+Before this went near real classrooms I ran a pre-launch security review of the authorization model, authentication, database privileges and input handling. The write-up — method, findings, and fixes, written honestly as a developer self-review — is in [docs/security-review.md](docs/security-review.md).
+
 ## Built with
 
 Python 3.13, FastAPI, the official MCP Python SDK, Pydantic, httpx, Supabase (Postgres, Auth,
